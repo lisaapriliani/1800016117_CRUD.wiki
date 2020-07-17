@@ -71,15 +71,10 @@ kita buat database sebagai berikut :
 
     ![alert](https://user-images.githubusercontent.com/62320758/87793026-e3add700-c86e-11ea-91b1-2d596e464f74.PNG)
 
-   **Halaman setelah dihapus **
+    Halaman setelah dihapus 
 
-    ![hapus after](https://user-images.githubusercontent.com/62320758/87793054-eb6d7b80-c86e-11ea-8bb8-111d4c21a322.PNG)
+    ![hapusssssss](https://user-images.githubusercontent.com/62320758/87793797-f07efa80-c86f-11ea-8a49-24348d2e556e.PNG)
 
-
-
-
+Sekian. semoga bermanfaat
 
 
-
-
-   
